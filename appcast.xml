@@ -3,13 +3,13 @@
   <channel>
     <title>dazdev</title>
     <item>
-      <title>0.5.6</title>
-      <pubDate>Wed, 25 Nov 2026 06:03:04 +0000</pubDate>
-      <sparkle:version>904</sparkle:version>
-      <sparkle:shortVersionString>0.5.6</sparkle:shortVersionString>
-      <enclosure url="https://github.com/dazwin/dazdev-releases/releases/download/v0.5.6/dazdev-0.5.6.dmg"
-                 sparkle:edSignature="kMuB7WQalizY9CyiSHkPoJH6wCn453gs7UwqxVvHIu3mmBs6FlTQZMozxCg+soc+uvXHx4usKWrRWj55i0E7BA=="
-                 length="71904205"
+      <title>0.5.10</title>
+      <pubDate>Wed, 16 Dec 2026 22:46:35 +0000</pubDate>
+      <sparkle:version>1071</sparkle:version>
+      <sparkle:shortVersionString>0.5.10</sparkle:shortVersionString>
+      <enclosure url="https://github.com/dazwin/dazdev-releases/releases/download/v0.5.10/dazdev-0.5.10.dmg"
+                 sparkle:edSignature="h9mdFCuQN2Uz4TZ5gYs5swUN8mSk87iQomjgSyg7Rhrai5wrlnObgxv+IpYwWKXf07wJ/SWDITGv+rw0x7sFAA=="
+                 length="90250352"
                  type="application/octet-stream"/>
     </item>
   </channel>
